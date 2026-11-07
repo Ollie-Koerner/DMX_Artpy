@@ -26,11 +26,29 @@
         "volume": 65
     },
 
+    "good_vibrations": {
+        "titel": "Good Vibrations",
+        "description": "The Beach Boys | 1966",
+        "music": "good_vibrations.mp3",
+        "audio_offset_ms": 3700,
+        "dmx_offset_ms": 0,
+        "volume": 100
+    },
+
     "happy_birthday": {
         "titel": "Happy Birthday",
         "description": "Happy Birthday - Orchastra",
         "music": "happy_birthday.mp3",
         "audio_offset_ms": 1200,
+        "dmx_offset_ms": 0,
+        "volume": 100
+    },
+
+    "messages_from_the_stars": {
+        "titel": "Messages from the Stars",
+        "description": "The RAH Band | 1983",
+        "music": "messages_from_the_stars.mp3",
+        "audio_offset_ms": 1400,
         "dmx_offset_ms": 0,
         "volume": 100
     },
