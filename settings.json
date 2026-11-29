@@ -1,4 +1,13 @@
 {
+    "christmas_baby_please_come_home": {
+        "titel": "Christmas (Baby Please Come Home)",
+        "description": "Darlene Love | 1963",
+        "music": "christmas_baby_please_come_home.mp3",
+        "audio_offset_ms": 1300,
+        "dmx_offset_ms": 0,
+        "volume": 100
+    },
+    
     "conga": {
         "titel": "Conga",
         "description": "Gloria Estefan | 1985",
