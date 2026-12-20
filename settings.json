@@ -53,6 +53,15 @@
         "volume": 100
     },
 
+    "let_it_snow": {
+        "titel": "Let Tt Snow! Let Tt Snow! Let Tt Snow!",
+        "description": "Frank Sinatra | 1950",
+        "music": "let_it_snow.mp3",
+        "audio_offset_ms": 4900,
+        "dmx_offset_ms": 0,
+        "volume": 100
+    },
+
     "messages_from_the_stars": {
         "titel": "Messages from the Stars",
         "description": "The RAH Band | 1983",
