@@ -35,6 +35,15 @@
         "volume": 65
     },
 
+    "girls_girls_girls": {
+        "titel": "Girls, Girls, Girls",
+        "description": "Mötley Crüe | 1987",
+        "music": "girls_girls_girls.mp3",
+        "audio_offset_ms": 4200,
+        "dmx_offset_ms": 0,
+        "volume": 100
+    },
+
     "good_vibrations": {
         "titel": "Good Vibrations",
         "description": "The Beach Boys | 1966",
